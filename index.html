@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home Made Food - Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="main-site">
+    <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+    <aside class="side-menu" id="side-menu">
+      <nav class="menu-content">
+        <button onclick="alert('Your Items clicked')">Your Items</button>
+        <button onclick="alert('Upload clicked')">Upload</button>
+        <button onclick="alert('Customer Feedback clicked')">Customer Feedback</button>
+        <button onclick="alert('Rating & Review clicked')">Rating & Review</button>
+        <button onclick="alert('Logout clicked')">Logout</button>
+      </nav>
+    </aside>
+
+    <div class="content">
+      <header>
+        <h1 class="glow-header">WELCOME TO HOME MADE ONLINE</h1>
+        <h3 class="sub-header">Your homemade food destination</h3>
+        <h4 class="sub-header">Fresh, Delicious, & Healthy</h4>
+        <hr class="header-line">
+      </header>
+
+      <div class="image-grid">
+        <img src="images/item1.png" alt="Item 1">
+        <img src="images/item2.png" alt="Item 2">
+        <img src="images/item3.png" alt="Item 3">
+        <img src="images/item4.png" alt="Item 4">
+        <img src="images/item5.png" alt="Item 5">
+        <img src="images/item6.png" alt="Item 6">
+      </div>
+
+      <div class="news-bar">ALL RIGHTS ARE RESERVED</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
